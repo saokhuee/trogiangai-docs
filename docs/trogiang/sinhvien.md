@@ -1,164 +1,108 @@
 ---
 sidebar_position: 4
 ---
+import Shot from '@site/src/components/Shot';
 
-import GoalBox from '@site/src/components/GoalBox';
+# Sinh viên
 
-# Chức năng của Sinh viên
+Menu của sinh viên: **Hôm nay**, **Học phần**, **Trả lời câu hỏi**, **Phản hồi**, **Thống kê**.
 
-<GoalBox>
-Hệ thống Trợ giảng AI được thiết kế nhằm **đồng hành và hỗ trợ sinh viên trong suốt quá trình học tập**, trước – trong – sau mỗi buổi học:
-  - Tiếp cận nhanh chóng bài giảng theo nhiều cách (tóm lược, chi tiết, keyword) giúp sinh viên **nắm bắt nội dung linh hoạt và phù hợp với nhu cầu cá nhân**
-  - **Làm bài kiểm tra thông minh** với hệ thống gồm trắc nghiệm, điền từ, tự luận – kèm theo **phân tích tự động điểm mạnh**, điểm yếu và gợi ý nội dung cần cải thiện
-  - **Tương tác chủ động với Trợ giảng AI** qua chức năng hỏi – đáp về kiến thức bất kỳ lúc nào
-  - Giúp sinh viên **rèn luyện thói quen tự học, nhận diện khoảng trống kiến thức**, từ đó nâng cao hiệu quả học tập mỗi ngày
-</GoalBox>
+## Hôm nay
 
-:::info
+Mở hệ thống là vào **Hôm nay**, nơi cho biết nên học gì ngay:
 
-Tài khoản sinh viên được thiết kế để hỗ trợ người học trong việc theo dõi tiến độ học tập và tham gia các lớp học. Các tính năng bao gồm:
-- **Thống kê cá nhân.**
-- **Quản lý Học phần:** `Kiến thức`, `Trợ giảng (Bài giảng, Kiểm tra)`
-- **Quản lý Phản hồi.** *(coming soon)*
+- **Học gì tiếp**: bài kế tiếp cần học, bài sắp hết hạn được đưa lên trước.
+- **Ôn lại**: các câu từng trả lời sai, hệ thống hỏi lại sau 1, 3 rồi 7 ngày để nhớ lâu.
+- **Chỗ còn yếu**: phần bài bạn hay sai, bấm để xem lại đúng chỗ đó.
+- **Các học phần**: tiến độ của từng học phần.
 
+<Shot src="/img/hoctiep/sv/hom-nay.jpg" caption="Màn Hôm nay" />
 
+## Học phần
+
+Danh sách học phần của bạn. Bấm vào học phần để thấy các bài học. Mỗi bài có thể có:
+
+| Nút | Làm gì |
+|---|---|
+| **Bài giảng 2.0** | Xem bài giảng có giọng đọc, trả lời câu hỏi giữa bài, hỏi trợ giảng |
+| **Bài giảng AI** | Xem slide và hỏi trợ giảng theo từng slide |
+| **Bài tập AI** | Làm bài luyện tập, AI chấm ngay |
+| **Tài liệu HT** | Đọc giáo trình tương tác theo chương |
+
+Hạn của từng bài hiện trên thẻ bài. Nên học xong trước hạn để không bị nhắc nhở.
+
+<Shot src="/img/hoctiep/sv/hoc-phan.jpg" caption="Danh sách học phần" />
+<Shot src="/img/hoctiep/sv/trong-hoc-phan.jpg" caption="Các bài học trong một học phần, kèm hạn từng bài" />
+
+## Bài giảng 2.0
+
+1. Bấm **Bài giảng 2.0** rồi **Bắt đầu học**. Bài phát giọng đọc kèm phụ đề, tự chuyển cảnh.
+2. Giữa bài có câu hỏi. Chọn đáp án và cho biết mức tự tin: **Mình chắc chắn**, **Mình chưa chắc** hoặc **Để sau**. Câu "đoán trước khi giảng" không tính đúng sai, chỉ để bạn suy nghĩ trước.
+3. Khung bên phải có 4 tab:
+   - **Hỏi bài**: hỏi trợ giảng về đúng chỗ đang xem. Trợ giảng gợi mở để bạn tự nghĩ, không đưa sẵn đáp án câu hỏi kiểm tra.
+   - **Lời giảng**: đọc lại lời giảng.
+   - **Mục lục**: nhảy đến cảnh bất kỳ.
+   - **Thuật ngữ**: tra nghĩa thuật ngữ trong bài.
+4. Cuối bài có phần vận dụng. Bạn có thể **giảng lại** ý chính bằng lời của mình để AI chỉ ra chỗ đúng, chỗ thiếu.
+
+Thoát giữa chừng thì lần sau mở lại sẽ tiếp tục đúng chỗ cũ.
+
+<Shot src="/img/hoctiep/sv/bg2-muc-luc.jpg" caption="Xem Bài giảng 2.0" />
+
+## Bài giảng AI
+
+Xem slide của bài. Ô chat bên cạnh trả lời câu hỏi theo slide đang mở. Bấm biểu tượng đánh giá dưới câu trả lời nếu thấy câu trả lời chưa tốt.
+
+<Shot src="/img/hoctiep/sv/bai-giang-ai.jpg" caption="Bài giảng AI" />
+
+## Bài tập AI
+
+1. Bấm **Bài tập AI**, xem hạn làm bài và số lần đã làm, rồi bấm **Làm bài tập**.
+2. Bài có trắc nghiệm, đúng sai, điền từ, tự luận. Đồng hồ đếm ngược ở góc trên; hết giờ bài tự nộp.
+3. Nộp xong thấy điểm và nhận xét ngay.
+
+:::warning
+Đang làm bài thì đừng chuyển sang mục khác hay đóng cửa sổ: hệ thống sẽ hỏi lại vì bài đang làm có thể bị mất. Hết giờ thì bài tự nộp và chấm.
 :::
 
-## 1. Thống kê cá nhân
-Xem báo cáo kết quả học tập: Sinh viên có thể theo dõi tiến độ được lịch sử cuộc hội thoại của mình. Trong tương lai sản phẩm sẽ phát triển để sinh viên có thể xem được thống kê của bản thân và thống kê được kết quả học tập của mình (điểm yếu, điểm cần cải thiện)
+Về điểm:
 
-![Thống kê cá nhân](/img/SV_img/SV_thongke.png)
+- Câu trắc nghiệm, đúng sai: điểm chính thức ngay.
+- Câu tự luận, điền từ: hiện **Điểm dự kiến · chờ duyệt** cho đến khi giảng viên duyệt, sau đó thành **Điểm chính thức**.
+- Được làm lại trong số lần cho phép (ví dụ 1/3) và trước hạn; hệ thống tính **lần cao nhất**. Mục **Lịch sử làm bài** liệt kê từng lần, bấm **Xem kết quả** để xem lại.
 
-<p style={{ textAlign: 'center' }}>
-  <em>Giao diện thống kê cá nhân.</em>
-</p>
+Thấy câu hỏi sai đề hoặc sai đáp án thì bấm **báo lỗi** ở câu đó. Câu hỏi trên slide của Bài giảng AI cũng báo lỗi được như vậy.
 
-## 2. Quản lý Học phần
-**Xem danh sách:** Xem các Học phần có trong hệ thống.
+<Shot src="/img/hoctiep/sv/bai-tap-ai.jpg" caption="Làm Bài tập AI" />
 
-![Học phần sinh viên](/img/SV_img/SV_hocphan.png)
+## Tài liệu HT
 
-<p style={{ textAlign: 'center' }}>
-  <em>Giao diện danh sách Học phần.</em>
-</p>
+Giáo trình tương tác của bài, chia theo chương. Đọc nội dung, xem ví dụ, làm câu hỏi tự kiểm tra cuối mỗi phần.
 
-**Tìm kiếm thông tin:** Tìm kiếm thông tin chương trình đào tạo theo tên, bộ lọc theo Học kỳ hoặc theo Chương trình đào tạo.
+<Shot src="/img/hoctiep/sv/tai-lieu-ht.jpg" caption="Tài liệu HT" />
 
-![Tìm kiếm thông tin theo tên](/img/SV_img/SV_timkiemhocphan.png)
+## Trả lời câu hỏi
 
-<p style={{ textAlign: 'center' }}>
-  <em>Giao diện tìm kiếm học phần theo tên.</em>
-</p>
+Dùng khi giảng viên kiểm tra nhanh trên lớp. Giảng viên giao câu nào thì câu đó hiện ngay trên màn này: trắc nghiệm (một hoặc nhiều đáp án), đúng sai, điền vào chỗ trống hoặc trả lời ngắn, có giới hạn thời gian. Chọn hoặc nhập đáp án rồi bấm gửi trước khi **Hết giờ**. Khi chưa có câu nào, màn hình báo **Đang chờ câu hỏi...**.
 
-### a. Học liệu
-Xem danh sách: Xem các Học liệu có trong hệ thống.
+<Shot src="/img/hoctiep/sv/tra-loi.jpg" caption="Đang chờ giảng viên giao câu hỏi" />
 
-![Học liệu](/img/SV_img/SV_dshoclieu.png)
+## Phản hồi
 
-<p style={{ textAlign: 'center' }}>
-  <em>Giao diện quản trị danh sách Học liệu.</em>
-</p>
+| Mục | Dùng khi |
+|---|---|
+| **Hỏi giảng viên** | Muốn hỏi giảng viên của lớp (kèm ảnh được). Giảng viên trả lời ngay trong mục này. |
+| **Thông báo từ giảng viên** | Đọc thông báo của giảng viên (nhắc hạn, dặn chuẩn bị) và trả lời nếu cần. |
+| **Phản hồi Chat AI** | Xem lại các đánh giá bạn đã gửi về câu trả lời của trợ giảng. |
+| **Phản hồi trợ giảng** | Báo vấn đề về bài giảng, tài liệu hoặc bài tập của một bài (ví dụ "AI chấm thiếu điểm câu 3"). Chọn học phần, lớp, trợ giảng, loại vấn đề, mô tả và đính kèm ảnh nếu cần. Tab **Lịch sử phản hồi** xem trả lời của giảng viên. |
+| **Báo lỗi câu hỏi** | Xem các câu bạn đã báo lỗi trong Bài tập AI và Bài giảng AI, cùng kết quả giảng viên xử lý. |
 
-### b. Trợ giảng
-**Xem danh sách:** Xem các `Trợ giảng` có trong hệ thống.
+<Shot src="/img/hoctiep/sv/hoi-gv.jpg" caption="Hỏi giảng viên" />
+<Shot src="/img/hoctiep/sv/thong-bao.jpg" caption="Thông báo từ giảng viên" />
+<Shot src="/img/hoctiep/sv/phan-hoi-tro-giang.jpg" caption="Gửi phản hồi trợ giảng" />
 
-![Danh sách trợ giảng](/img/SV_img/SV_dstrogiang.png)
+## Thống kê
 
-<p style={{ textAlign: 'center' }}>
-  <em>Giao diện quản trị danh sách trợ giảng.</em>
-</p>
+Trang **Phân tích học tập** của riêng bạn, có các tab **Tổng quan**, **Học tập**, **Điểm tổng kết**: tỉ lệ hoàn thành bài kiểm tra, danh sách bài đã học, điểm theo học phần. Lọc theo học phần, trợ giảng.
 
-
-#### Xem nội dung bài giảng
-
-Học sinh có thể truy cập vào xem bài giảng hoặc làm bài kiểm tra bằng cách chọn nút Bài giảng AI trên mô hình trợ giảng.
-
-![Nút Bài giảng AI](/img/SV_img/SV_nutbaigiangAI.png)
-
-<p style={{ textAlign: 'center' }}>
-  <em>Vị trí nút Bài giảng AI.</em>
-</p>
-
-![Bài giảng](/img/png/baiGiang.png)
-
-<p style={{ textAlign: 'center' }}>
-  <em>Giao diện Bài giảng.</em>
-</p>
-
-#### Làm bài kiểm tra
-
-Học sinh có thể bắt đầu kiểm tra bằng cách chọn nút **Kiểm tra** trên mô hình trợ giảng
-
-![Nút Kiểm tra](/img/SV_img/SV_nutbaitap.png)
-
-<p style={{ textAlign: 'center' }}>
-  <em>Vị trí nút Kiểm tra.</em>
-</p>
-
-Các câu hỏi sẽ được tạo tự động bằng AI từ dữ liệu bài giảng, bao gồm 20 câu hỏi: `Trắc nghiệm`, `Điền chỗ trống` và `Tự luận`.
-
-![Giao diện câu hỏi kiểm tra](/img/gif/testWithAI.gif)
-
-<p style={{ textAlign: 'center' }}>
-  <em>Giao diện Các dạng câu hỏi kiểm tra.</em>
-</p>
-
-Sau khi Sinh viên hoàn thành hết các câu kiểm tra trợ lý AI sẽ chấm bài đưa ra `Điểm số`, `Tỷ lệ đúng`, `Thời gian`, `Nhận xét tổng quan`, `Kiến thức đã nắm được`, `Cần Cải Thiện`, `Gợi ý cải thiện`, Xem chi tiết đáp án từng câu và giải thích đáp án.
-
-![Giao diện kiểm tra với AI](/img/gif/testWithAI.gif)
-
-<p style={{ textAlign: 'center' }}>
-  <em>Giao diện kiểm tra với AI.</em>
-</p>
-
-#### Bài giảng AI
-
-- **Truy cập và học tập linh hoạt**: Hệ thống cho phép sinh viên đọc nội dung bài giảng, bao gồm văn bản, hình ảnh đính kèm, được tạo tự động bởi AI dựa trên dữ liệu học phần.
-      ![Giao diện Nội dung Bài giảng AI](/img/SV_img/SV_baigiangAI.png)
-      <p style={{ textAlign: 'center' }}>
-        <em>Giao diện Nội dung Bài giảng AI.</em>
-      </p>
-
-- **Học qua audio bài giảng:** Sinh viên có thể bật tính năng Audio để nghe toàn bộ nội dung bài giảng. Ngoài ra sinh viên có thể tạm dừng, tua lại, điều chỉnh tốc độ phát hoặc nghe lại nhiều lần để củng cố kiến thức của mình.
-      ![Audio bài giảng](/img/png/audio.png)
-      <p style={{ textAlign: 'center' }}>
-        <em>Vị trí bật audio bài giảng.</em>
-      </p>
-
-- **Tương tác với nội dung**: Sinh viên chỉ có thể chuyển slide sau khi trả lời đúng câu hỏi ôn tập (hiểu bài).
-      ![Giao diện Câu hỏi ôn tập Bài giảng AI](/img/SV_img/SV_cauhoislide.png)
-      <p style={{ textAlign: 'center' }}>
-        <em>Giao diện Câu hỏi ôn tập Bài giảng AI.</em>
-      </p>
-
-- **Hỏi đáp chủ động**: Sinh viên có thể đặt câu hỏi trực tiếp với Trợ giảng AI để làm rõ kiến thức, với giao diện hỗ trợ **lịch sử chat** để xem lại các đoạn hội thoại cũ.
-      ![Giao diện Chat Bài giảng AI](/img/SV_img/SV_chatAI.png)
-      <p style={{ textAlign: 'center' }}>
-        <em>Giao diện Chat Bài giảng AI.</em>
-      </p>
-
-- **Sinh viên kiểm tra tiến độ bài học:** Sinh viên có thể kiểm tra tiến độ bài học tập của mình trong và sau quá trình học tập trên bài giảng AI.
-     ![Nút kiểm tra tiến độ](/img/SV_img/SV_nuttiendo.png)
-      <p style={{ textAlign: 'center' }}>
-        <em>Sinh viên chọn nút để kiểm tra tiến độ học tập.</em>
-      </p>
-
-     ![Giao diện kiểm tra tiến độ học tập](/img/SV_img/SV_tiendo.png)
-      <p style={{ textAlign: 'center' }}>
-        <em>Giao diện kiểm tra tiến độ học tập.</em>
-      </p>
-
-    **Công thức tính điểm chuyên cần (Tự học)**
-
-      Hệ thống tự động tính toán điểm chuyên cần của sinh viên dựa trên tiến độ xem slide và thời hạn (deadline) đã được thiết lập. Công thức áp dụng hệ số giảm điểm đối với các nội dung hoàn thành muộn.
-
-      ![Công thức tính điểm chuyên cần](/img/GV_img/image.png)
-  
-- **Hướng dẫn sử dụng**:
-  1. Truy cập danh sách **Trợ giảng** từ giao diện Quản lý Học phần.
-  2. Chọn bài giảng mong muốn từ danh sách hoặc tìm kiếm bằng từ khóa.
-  3. Nhấp vào **Bài giảng AI** để xem nội dung hoặc bắt đầu tương tác với AI.
-  4. Sử dụng ô nhập liệu để đặt câu hỏi hoặc yêu cầu tóm tắt nội dung.
-  5. Bật audio để nghe trực tiếp nội dung bài giảng.
-  6. Trả lời câu hỏi ôn tập để chuyển sang slide kế tiếp.
-
+<Shot src="/img/hoctiep/sv/thong-ke.jpg" caption="Thống kê cá nhân" />
